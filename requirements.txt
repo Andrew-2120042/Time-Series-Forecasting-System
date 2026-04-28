@@ -1,0 +1,15 @@
+pandas
+openpyxl
+numpy
+scikit-learn
+xgboost
+prophet
+pmdarima
+tensorflow
+fastapi
+uvicorn[standard]
+tqdm
+holidays
+matplotlib
+streamlit
+requests

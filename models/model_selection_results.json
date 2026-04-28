@@ -1,0 +1,905 @@
+{
+  "Alabama": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 3975774.23,
+        "rmse": 4216124.39
+      },
+      "prophet": {
+        "mae": 5860956.57,
+        "rmse": 6431740.45
+      },
+      "xgboost": {
+        "mae": 3765638.62,
+        "rmse": 4253214.92
+      },
+      "lstm": {
+        "mae": 1275239.87,
+        "rmse": 1527340.23
+      }
+    }
+  },
+  "Arizona": {
+    "best_model": "arima",
+    "scores": {
+      "arima": {
+        "mae": 6019886.86,
+        "rmse": 6291472.85
+      },
+      "prophet": {
+        "mae": 10617294.6,
+        "rmse": 11194630.69
+      },
+      "xgboost": {
+        "mae": 20620388.89,
+        "rmse": 21357621.15
+      },
+      "lstm": {
+        "mae": 6501320.91,
+        "rmse": 7199667.03
+      }
+    }
+  },
+  "Arkansas": {
+    "best_model": "xgboost",
+    "scores": {
+      "arima": {
+        "mae": 2663853.08,
+        "rmse": 2854227.76
+      },
+      "prophet": {
+        "mae": 5701896.34,
+        "rmse": 6141296.03
+      },
+      "xgboost": {
+        "mae": 2658734.33,
+        "rmse": 2935709.28
+      },
+      "lstm": {
+        "mae": 2706606.85,
+        "rmse": 3102738.69
+      }
+    }
+  },
+  "California": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 23945265.07,
+        "rmse": 25768237.22
+      },
+      "prophet": {
+        "mae": 35424916.83,
+        "rmse": 40655721.88
+      },
+      "xgboost": {
+        "mae": 36273375.56,
+        "rmse": 38429597.09
+      },
+      "lstm": {
+        "mae": 14885607.1,
+        "rmse": 17283729.09
+      }
+    }
+  },
+  "Colorado": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 4384420.03,
+        "rmse": 4501777.57
+      },
+      "prophet": {
+        "mae": 8888965.96,
+        "rmse": 9197421.69
+      },
+      "xgboost": {
+        "mae": 9297985.75,
+        "rmse": 9395932.0
+      },
+      "lstm": {
+        "mae": 1573158.57,
+        "rmse": 1921580.11
+      }
+    }
+  },
+  "Connecticut": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 1566202.21,
+        "rmse": 1592129.42
+      },
+      "prophet": {
+        "mae": 3879379.06,
+        "rmse": 4574074.19
+      },
+      "xgboost": {
+        "mae": 1359157.42,
+        "rmse": 1537184.63
+      },
+      "lstm": {
+        "mae": 1127383.87,
+        "rmse": 1639007.55
+      }
+    }
+  },
+  "Florida": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 8792295.4,
+        "rmse": 9895011.07
+      },
+      "prophet": {
+        "mae": 13884400.81,
+        "rmse": 19056713.71
+      },
+      "xgboost": {
+        "mae": 26043181.28,
+        "rmse": 32017642.59
+      },
+      "lstm": {
+        "mae": 7732589.2,
+        "rmse": 10738448.64
+      }
+    }
+  },
+  "Georgia": {
+    "best_model": "xgboost",
+    "scores": {
+      "arima": {
+        "mae": 5548203.16,
+        "rmse": 7350436.04
+      },
+      "prophet": {
+        "mae": 8042961.72,
+        "rmse": 9735373.13
+      },
+      "xgboost": {
+        "mae": 4659847.52,
+        "rmse": 5311270.53
+      },
+      "lstm": {
+        "mae": 5155873.49,
+        "rmse": 6559582.28
+      }
+    }
+  },
+  "Illinois": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 8479377.29,
+        "rmse": 8506050.64
+      },
+      "prophet": {
+        "mae": 18767326.59,
+        "rmse": 19293295.27
+      },
+      "xgboost": {
+        "mae": 6997577.84,
+        "rmse": 7644240.66
+      },
+      "lstm": {
+        "mae": 5461054.68,
+        "rmse": 6986236.37
+      }
+    }
+  },
+  "Indiana": {
+    "best_model": "xgboost",
+    "scores": {
+      "arima": {
+        "mae": 4949166.41,
+        "rmse": 4986962.69
+      },
+      "prophet": {
+        "mae": 9269331.35,
+        "rmse": 9810768.24
+      },
+      "xgboost": {
+        "mae": 2711686.49,
+        "rmse": 3749450.15
+      },
+      "lstm": {
+        "mae": 3848197.05,
+        "rmse": 4737187.39
+      }
+    }
+  },
+  "Iowa": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 2621554.64,
+        "rmse": 2752814.73
+      },
+      "prophet": {
+        "mae": 5616293.17,
+        "rmse": 5924472.72
+      },
+      "xgboost": {
+        "mae": 3408089.56,
+        "rmse": 3651206.44
+      },
+      "lstm": {
+        "mae": 2092025.29,
+        "rmse": 2657607.03
+      }
+    }
+  },
+  "Kansas": {
+    "best_model": "arima",
+    "scores": {
+      "arima": {
+        "mae": 2737463.24,
+        "rmse": 2764371.27
+      },
+      "prophet": {
+        "mae": 4817248.95,
+        "rmse": 5374917.44
+      },
+      "xgboost": {
+        "mae": 5992586.39,
+        "rmse": 6381063.72
+      },
+      "lstm": {
+        "mae": 3232582.77,
+        "rmse": 3392844.03
+      }
+    }
+  },
+  "Kentucky": {
+    "best_model": "arima",
+    "scores": {
+      "arima": {
+        "mae": 3374140.98,
+        "rmse": 3454186.09
+      },
+      "prophet": {
+        "mae": 6532146.36,
+        "rmse": 7152361.11
+      },
+      "xgboost": {
+        "mae": 5052801.0,
+        "rmse": 5248817.88
+      },
+      "lstm": {
+        "mae": 4112441.82,
+        "rmse": 4704359.05
+      }
+    }
+  },
+  "Louisiana": {
+    "best_model": "arima",
+    "scores": {
+      "arima": {
+        "mae": 4994887.12,
+        "rmse": 5317285.95
+      },
+      "prophet": {
+        "mae": 6490785.91,
+        "rmse": 7470917.65
+      },
+      "xgboost": {
+        "mae": 5398696.23,
+        "rmse": 5918785.99
+      },
+      "lstm": {
+        "mae": 5419057.6,
+        "rmse": 5845562.45
+      }
+    }
+  },
+  "Maine": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 1255631.68,
+        "rmse": 1377293.43
+      },
+      "prophet": {
+        "mae": 3171660.45,
+        "rmse": 3367917.72
+      },
+      "xgboost": {
+        "mae": 1159887.09,
+        "rmse": 1323459.26
+      },
+      "lstm": {
+        "mae": 686894.54,
+        "rmse": 827535.71
+      }
+    }
+  },
+  "Maryland": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 2547581.34,
+        "rmse": 2641775.52
+      },
+      "prophet": {
+        "mae": 5670544.68,
+        "rmse": 6409374.83
+      },
+      "xgboost": {
+        "mae": 2110913.47,
+        "rmse": 2191542.08
+      },
+      "lstm": {
+        "mae": 1379689.02,
+        "rmse": 1738309.81
+      }
+    }
+  },
+  "Massachusetts": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 3210143.89,
+        "rmse": 3284508.06
+      },
+      "prophet": {
+        "mae": 8527093.92,
+        "rmse": 9074818.12
+      },
+      "xgboost": {
+        "mae": 1417512.71,
+        "rmse": 2284702.11
+      },
+      "lstm": {
+        "mae": 1399352.07,
+        "rmse": 1856677.86
+      }
+    }
+  },
+  "Michigan": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 5855233.16,
+        "rmse": 5975273.37
+      },
+      "prophet": {
+        "mae": 13502907.41,
+        "rmse": 14102918.39
+      },
+      "xgboost": {
+        "mae": 6455746.85,
+        "rmse": 6702113.53
+      },
+      "lstm": {
+        "mae": 2182119.35,
+        "rmse": 2748831.86
+      }
+    }
+  },
+  "Minnesota": {
+    "best_model": "arima",
+    "scores": {
+      "arima": {
+        "mae": 2358932.79,
+        "rmse": 2484917.64
+      },
+      "prophet": {
+        "mae": 7841904.19,
+        "rmse": 8393955.69
+      },
+      "xgboost": {
+        "mae": 8377220.31,
+        "rmse": 9368650.08
+      },
+      "lstm": {
+        "mae": 2535406.09,
+        "rmse": 2953429.67
+      }
+    }
+  },
+  "Mississippi": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 1953184.1,
+        "rmse": 2077468.88
+      },
+      "prophet": {
+        "mae": 11917995.51,
+        "rmse": 12091088.01
+      },
+      "xgboost": {
+        "mae": 2173095.14,
+        "rmse": 2351131.22
+      },
+      "lstm": {
+        "mae": 1397718.91,
+        "rmse": 1657946.86
+      }
+    }
+  },
+  "Missouri": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 5254118.83,
+        "rmse": 5397648.46
+      },
+      "prophet": {
+        "mae": 9258675.16,
+        "rmse": 10151458.24
+      },
+      "xgboost": {
+        "mae": 6271880.26,
+        "rmse": 6519023.36
+      },
+      "lstm": {
+        "mae": 4188891.02,
+        "rmse": 5614447.84
+      }
+    }
+  },
+  "Nebraska": {
+    "best_model": "arima",
+    "scores": {
+      "arima": {
+        "mae": 1389624.34,
+        "rmse": 1460470.23
+      },
+      "prophet": {
+        "mae": 7452547.14,
+        "rmse": 7537823.83
+      },
+      "xgboost": {
+        "mae": 3842275.28,
+        "rmse": 4095311.57
+      },
+      "lstm": {
+        "mae": 2704350.61,
+        "rmse": 2872964.69
+      }
+    }
+  },
+  "Nevada": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 2583139.69,
+        "rmse": 2629361.48
+      },
+      "prophet": {
+        "mae": 4704312.25,
+        "rmse": 5160927.22
+      },
+      "xgboost": {
+        "mae": 3195440.66,
+        "rmse": 3274526.38
+      },
+      "lstm": {
+        "mae": 1374033.59,
+        "rmse": 1561750.73
+      }
+    }
+  },
+  "New Hampshire": {
+    "best_model": "xgboost",
+    "scores": {
+      "arima": {
+        "mae": 1182154.73,
+        "rmse": 1191227.14
+      },
+      "prophet": {
+        "mae": 3655288.74,
+        "rmse": 3782886.21
+      },
+      "xgboost": {
+        "mae": 1009744.41,
+        "rmse": 1078230.19
+      },
+      "lstm": {
+        "mae": 1428824.41,
+        "rmse": 1531561.08
+      }
+    }
+  },
+  "New Mexico": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 2010736.53,
+        "rmse": 2035163.72
+      },
+      "prophet": {
+        "mae": 3569475.33,
+        "rmse": 3718972.47
+      },
+      "xgboost": {
+        "mae": 3061963.3,
+        "rmse": 3107143.04
+      },
+      "lstm": {
+        "mae": 1557467.42,
+        "rmse": 1879387.59
+      }
+    }
+  },
+  "New York": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 7838511.61,
+        "rmse": 7895804.83
+      },
+      "prophet": {
+        "mae": 23389517.57,
+        "rmse": 25053904.22
+      },
+      "xgboost": {
+        "mae": 15494268.99,
+        "rmse": 15747667.6
+      },
+      "lstm": {
+        "mae": 3801112.5,
+        "rmse": 5243242.82
+      }
+    }
+  },
+  "North Carolina": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 8178204.03,
+        "rmse": 8254610.22
+      },
+      "prophet": {
+        "mae": 16964088.54,
+        "rmse": 17918268.71
+      },
+      "xgboost": {
+        "mae": 7671508.71,
+        "rmse": 8093004.38
+      },
+      "lstm": {
+        "mae": 4403289.62,
+        "rmse": 5284453.13
+      }
+    }
+  },
+  "Ohio": {
+    "best_model": "arima",
+    "scores": {
+      "arima": {
+        "mae": 8248078.81,
+        "rmse": 8306773.67
+      },
+      "prophet": {
+        "mae": 17222452.67,
+        "rmse": 18052191.95
+      },
+      "xgboost": {
+        "mae": 8625369.1,
+        "rmse": 8665717.33
+      },
+      "lstm": {
+        "mae": 9532164.0,
+        "rmse": 10972251.49
+      }
+    }
+  },
+  "Oklahoma": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 3239689.11,
+        "rmse": 3349019.31
+      },
+      "prophet": {
+        "mae": 7317734.56,
+        "rmse": 7922160.99
+      },
+      "xgboost": {
+        "mae": 8429746.07,
+        "rmse": 8713253.26
+      },
+      "lstm": {
+        "mae": 2889455.56,
+        "rmse": 3485657.57
+      }
+    }
+  },
+  "Oregon": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 3333100.51,
+        "rmse": 3504301.29
+      },
+      "prophet": {
+        "mae": 8744935.49,
+        "rmse": 9088331.66
+      },
+      "xgboost": {
+        "mae": 5347200.83,
+        "rmse": 5709929.86
+      },
+      "lstm": {
+        "mae": 2874848.67,
+        "rmse": 3500456.62
+      }
+    }
+  },
+  "Pennsylvania": {
+    "best_model": "xgboost",
+    "scores": {
+      "arima": {
+        "mae": 6079819.17,
+        "rmse": 6113467.63
+      },
+      "prophet": {
+        "mae": 13624571.8,
+        "rmse": 14794963.81
+      },
+      "xgboost": {
+        "mae": 5350514.77,
+        "rmse": 5895426.1
+      },
+      "lstm": {
+        "mae": 6171415.91,
+        "rmse": 7100387.34
+      }
+    }
+  },
+  "Rhode Island": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 564731.02,
+        "rmse": 585017.59
+      },
+      "prophet": {
+        "mae": 1509896.84,
+        "rmse": 1687492.09
+      },
+      "xgboost": {
+        "mae": 670896.01,
+        "rmse": 687211.73
+      },
+      "lstm": {
+        "mae": 321313.97,
+        "rmse": 510202.31
+      }
+    }
+  },
+  "South Carolina": {
+    "best_model": "xgboost",
+    "scores": {
+      "arima": {
+        "mae": 4496050.77,
+        "rmse": 4649703.23
+      },
+      "prophet": {
+        "mae": 10360893.27,
+        "rmse": 11048450.3
+      },
+      "xgboost": {
+        "mae": 2515264.47,
+        "rmse": 3099948.99
+      },
+      "lstm": {
+        "mae": 5992467.53,
+        "rmse": 6688737.45
+      }
+    }
+  },
+  "South Dakota": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 805745.64,
+        "rmse": 819923.08
+      },
+      "prophet": {
+        "mae": 2002908.58,
+        "rmse": 2050657.46
+      },
+      "xgboost": {
+        "mae": 1226512.35,
+        "rmse": 1269409.02
+      },
+      "lstm": {
+        "mae": 581070.62,
+        "rmse": 689299.06
+      }
+    }
+  },
+  "Tennessee": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 5144584.35,
+        "rmse": 5316277.9
+      },
+      "prophet": {
+        "mae": 10540113.76,
+        "rmse": 11351943.0
+      },
+      "xgboost": {
+        "mae": 4669375.16,
+        "rmse": 5300092.84
+      },
+      "lstm": {
+        "mae": 3093986.11,
+        "rmse": 3852594.84
+      }
+    }
+  },
+  "Texas": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 20228024.71,
+        "rmse": 21001859.33
+      },
+      "prophet": {
+        "mae": 35948444.83,
+        "rmse": 39175187.26
+      },
+      "xgboost": {
+        "mae": 20252734.35,
+        "rmse": 22002418.23
+      },
+      "lstm": {
+        "mae": 16170240.05,
+        "rmse": 18655090.12
+      }
+    }
+  },
+  "Utah": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 2380701.54,
+        "rmse": 2408326.01
+      },
+      "prophet": {
+        "mae": 4023601.42,
+        "rmse": 4181313.05
+      },
+      "xgboost": {
+        "mae": 3785810.61,
+        "rmse": 3914733.63
+      },
+      "lstm": {
+        "mae": 2011884.25,
+        "rmse": 2226640.29
+      }
+    }
+  },
+  "Vermont": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 131458.02,
+        "rmse": 173987.9
+      },
+      "prophet": {
+        "mae": 931653.95,
+        "rmse": 1007095.86
+      },
+      "xgboost": {
+        "mae": 181112.2,
+        "rmse": 202152.19
+      },
+      "lstm": {
+        "mae": 109142.18,
+        "rmse": 123855.77
+      }
+    }
+  },
+  "Virginia": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 5481890.1,
+        "rmse": 5670266.36
+      },
+      "prophet": {
+        "mae": 12753389.4,
+        "rmse": 13502375.7
+      },
+      "xgboost": {
+        "mae": 8340967.41,
+        "rmse": 8510915.78
+      },
+      "lstm": {
+        "mae": 4501336.39,
+        "rmse": 5254409.12
+      }
+    }
+  },
+  "Washington": {
+    "best_model": "arima",
+    "scores": {
+      "arima": {
+        "mae": 3313826.99,
+        "rmse": 3518558.39
+      },
+      "prophet": {
+        "mae": 11613383.76,
+        "rmse": 12165923.63
+      },
+      "xgboost": {
+        "mae": 7888746.61,
+        "rmse": 8683006.36
+      },
+      "lstm": {
+        "mae": 4293747.34,
+        "rmse": 4641221.78
+      }
+    }
+  },
+  "West Virginia": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 2006761.2,
+        "rmse": 2072994.67
+      },
+      "prophet": {
+        "mae": 4550962.3,
+        "rmse": 4858614.73
+      },
+      "xgboost": {
+        "mae": 6911485.22,
+        "rmse": 7091260.99
+      },
+      "lstm": {
+        "mae": 1539655.48,
+        "rmse": 1985607.98
+      }
+    }
+  },
+  "Wisconsin": {
+    "best_model": "arima",
+    "scores": {
+      "arima": {
+        "mae": 3150422.64,
+        "rmse": 3322556.21
+      },
+      "prophet": {
+        "mae": 8222459.41,
+        "rmse": 8736248.46
+      },
+      "xgboost": {
+        "mae": 4714764.48,
+        "rmse": 4852365.41
+      },
+      "lstm": {
+        "mae": 3967041.93,
+        "rmse": 4415676.34
+      }
+    }
+  },
+  "Wyoming": {
+    "best_model": "lstm",
+    "scores": {
+      "arima": {
+        "mae": 514736.14,
+        "rmse": 521905.89
+      },
+      "prophet": {
+        "mae": 1320846.5,
+        "rmse": 1380429.53
+      },
+      "xgboost": {
+        "mae": 398445.65,
+        "rmse": 405041.03
+      },
+      "lstm": {
+        "mae": 103088.45,
+        "rmse": 123183.7
+      }
+    }
+  }
+}
