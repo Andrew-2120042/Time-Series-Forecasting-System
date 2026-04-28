@@ -148,9 +148,3 @@ All rolling and lag features are computed with a one-period shift to prevent dat
 6. Retrain winner on full data and generate the final 8-week forecast
 
 ---
-
-## Requirements
-
-- Python 3.9+
-- 8 GB RAM recommended
-- Dataset file must be placed at data/Forecasting_Case-_Study.xlsx
